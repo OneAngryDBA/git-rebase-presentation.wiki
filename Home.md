@@ -10,4 +10,6 @@ Add this to your ~/.gitconfig
 ### Experiment with Merge
 ```bash
 cd ~/bpg-1-rebase/merge
+# Checkout how the history looks.
+git lg
 ```
